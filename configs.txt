@@ -1,7 +1,5 @@
 vless://50414e45-4c5f-5a45-5553-517a8b50ccbd@pdz600e6ub1s.0oz1h9ekur1s.workers.dev:8443?path=%2Fstream%2FPANEL_ZEUS%2F517a8b50ccbd&security=tls&encryption=none&insecure=0&host=pdz600e6ub1s.0oz1h9ekur1s.workers.dev&fp=unsafe&type=ws&allowInsecure=0&sni=pdz600e6ub1s.0oz1h9ekur1s.workers.dev#Soild%20Tunnel%201
 
-ss://MjAyMi1ibGFrZTMtYWVzLTEyOC1nY206amx0R1J0ZXE5ZGZjU0RzVzZKUmYzUT09OlNzVnJKb0hYSzIwUjNnY0h6V3BuTGc9PQ==@srvd.hqspeed.shop:21796?security=none&type=tcp#HighspeedD2-Testfwua-307.20MB%F0%9F%93%8A-23H%E2%8F%B3
-
 vless://50414e45-4c5f-5a45-5553-517a8b50ccbd@104.16.156.112:8443?path=%2Fstream%2FPANEL_ZEUS%2F517a8b50ccbd&security=tls&encryption=none&insecure=0&host=pdz600e6ub1s.0oz1h9ekur1s.workers.dev&fp=unsafe&type=ws&allowInsecure=0&sni=pdz600e6ub1s.0oz1h9ekur1s.workers.dev#Soild%20Tunnel%202
 
 vless://50414e45-4c5f-5a45-5553-517a8b50ccbd@104.254.140.30:8443?path=%2Fstream%2FPANEL_ZEUS%2F517a8b50ccbd&security=tls&encryption=none&insecure=0&host=pdz600e6ub1s.0oz1h9ekur1s.workers.dev&fp=unsafe&type=ws&allowInsecure=0&sni=pdz600e6ub1s.0oz1h9ekur1s.workers.dev#Soild%20Tunnel%203
