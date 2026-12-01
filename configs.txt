@@ -1,8 +1,1 @@
-# Soild Configs
-# One share link per line: vless, vmess, trojan, ss.
-# Lines starting with # and empty lines are ignored.
-# The app picks these up within 30 minutes of saving this file.
-
-vless://a5b1d16b-719b-4bd6-9d7b-fe6d84607da9@188.114.98.0:443?encryption=none&security=tls&type=xhttp&host=fortuna.masynbazar.ru&path=%2F&mode=packet-up&sni=fortuna.masynbazar.ru&alpn=h2&fp=unsafe#Fortuna%20xhttp
-vless://5f4e9bd0-4c9a-416b-92c3-ca43174728de@188.114.98.0:443?security=tls&type=ws&host=farsnewsir.pages.dev&path=%2F&sni=farsnewsir.pages.dev&alpn=http%2F1.1&fp=unsafe&headerType=none#FarsNews%20ws
-vless://e58384f2-76ba-400b-ae0a-8271b4c9c310@188.114.98.0:443?encryption=none&security=tls&type=xhttp&host=crm.dpdns.org&path=%2Fapi%2Fv1%2Fstream&mode=auto&sni=crm.dpdns.org&alpn=h2%2Chttp%2F1.1&fp=unsafe#CRM%20xhttp
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@149.88.106.73:19999#Singapore
