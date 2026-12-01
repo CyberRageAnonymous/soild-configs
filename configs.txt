@@ -1,2 +1,3 @@
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@149.88.106.73:19999#Singapore
+vless://50414e45-4c5f-5a45-5553-517a8b50ccbd@pdz600e6ub1s.0oz1h9ekur1s.workers.dev:8443?path=%2Fstream%2FPANEL_ZEUS%2F517a8b50ccbd&security=tls&encryption=none&insecure=0&host=pdz600e6ub1s.0oz1h9ekur1s.workers.dev&fp=unsafe&type=ws&allowInsecure=0&sni=pdz600e6ub1s.0oz1h9ekur1s.workers.dev#Soild%20Tunnel%201
+
 ss://MjAyMi1ibGFrZTMtYWVzLTEyOC1nY206amx0R1J0ZXE5ZGZjU0RzVzZKUmYzUT09OlNzVnJKb0hYSzIwUjNnY0h6V3BuTGc9PQ==@srvd.hqspeed.shop:21796?security=none&type=tcp#HighspeedD2-Testfwua-307.20MB%F0%9F%93%8A-23H%E2%8F%B3
