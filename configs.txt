@@ -246,3 +246,7 @@ vless://50414e45-4c5f-5a45-5553-5ed1aed0733f@[2606:4700:3032::ac43:b23e]:2083?pa
   },
   "remarks": "Soild Config 8 IPv4 2"
 }
+
+masque://MHcCAQEEIBA9Dsu%2B9pPKjkv0eq5VUWaWq6nqkn528n%2F5TnfVcHoeoAoGCCqGSM49AwEHoUQDQgAEx9a6rSLlXGrALzBfc8kcuU8f2Pz7XWa9hZ03QW64ap%2BFgtjL0U6%2FgpnvYoi5qA6lpv0%2B%2BOapyCvMM2UCtwpcCw%3D%3D@162.159.198.2:443?publickey=MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r%2B%2Fh4mcG7SxI8tsW8OR1A5tv%2FzCzVbCRRh2t87%2FkxnP6lAy0lkr7qYwu%2Box%2Bk3dr6w%3D%3D&address=172.16.0.2/32,2606:4700:110:8fd7:c48b:a7b0:5afe:76cf/128&sni=masque.cloudflareclient.com&alpn=h2&dns=1.1.1.1,8.8.8.8#Soild%20WARP%20Masque
+
+wireguard://oEnRaNumfF35X3bGimy3ZhQ%2F%2BnAzR%2FkH%2BDYuDBDZa3U%3D@162.159.192.4:2408?publickey=bmXOC%2BF1FxEMF9dyiK2H5%2F1SUtzH0JuVo51h2wPfgyo%3D&address=172.16.0.2/32,2606:4700:110:82f2:31ca:2fbb:7f44:45bb/128&reserved=62,77,139&mtu=1280&keepalive=25&dns=1.1.1.1,8.8.8.8#Soild%20WARP%20WireGuard
