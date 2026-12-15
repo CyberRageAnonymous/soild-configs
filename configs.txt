@@ -2,8 +2,6 @@ vless://50414e45-4c5f-5a45-5553-5ed1aed0733f@[2606:4700:3035::6815:2262]:2083?pa
 
 vless://50414e45-4c5f-5a45-5553-5ed1aed0733f@[2606:4700:3030::6815:50ce]:2083?path=%2Fstream%2FPANEL_ZEUS%2F5ed1aed0733f&security=tls&encryption=none&insecure=0&host=q8zl7hedu2ys.xiz79ne7uwms.workers.dev&fp=unsafe&type=ws&allowInsecure=0&sni=q8zl7hedu2ys.xiz79ne7uwms.workers.dev#Soild%20Configs%202
 
-vless://50414e45-4c5f-5a45-5553-5ed1aed0733f@[2606:4700:3032::ac43:b23e]:2083?path=%2Fstream%2FPANEL_ZEUS%2F5ed1aed0733f&security=tls&encryption=none&insecure=0&host=q8zl7hedu2ys.xiz79ne7uwms.workers.dev&fp=unsafe&type=ws&allowInsecure=0&sni=q8zl7hedu2ys.xiz79ne7uwms.workers.dev#Soild%20Config%203
-
 {
   "_v2rayNG | Happ | PattNG": [
     "Please keep the Xray core and your v2ray client up to date; some clients may be incompatible",
